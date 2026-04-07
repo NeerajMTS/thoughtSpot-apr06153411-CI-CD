@@ -1,0 +1,24 @@
+[ {
+  "originalGuid" : "c3f6267a-1204-4559-8b5c-2b247f7d5fd6",
+  "mappedGuid" : "81657248-473d-4568-950b-420194993a82",
+  "counter" : 0,
+  "additionalMapping" : {
+    "1bcc3195-7708-4521-95a4-eee1abeafc81" : "eeb56c44-ed9f-404e-8170-586339ceb2f8",
+    "29beb6b1-2a6f-489e-ba14-0ae3b74c0fc4" : "7c5bce96-8035-418f-8fca-7091755c28aa"
+  }
+}, {
+  "originalGuid" : "9d02602e-5a13-4f98-990c-0771a12733a1",
+  "mappedGuid" : "95af37b8-aeb6-4ff6-9a3f-bd0df90e2557",
+  "counter" : 0,
+  "additionalMapping" : { }
+}, {
+  "originalGuid" : "2c73e7bd-36d5-4da8-b0fa-afb88b51af7a",
+  "mappedGuid" : "853fd380-628b-4fd4-b1b8-cefba204d93d",
+  "counter" : 0,
+  "additionalMapping" : { }
+}, {
+  "originalGuid" : "052a8e2b-e2b8-4d5b-8201-bbdeee8504a5",
+  "mappedGuid" : "ba5d8f47-136b-4b1e-82c7-67e768cf16bc",
+  "counter" : 0,
+  "additionalMapping" : { }
+} ]
